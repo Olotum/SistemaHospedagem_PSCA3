@@ -4,7 +4,7 @@ public class Casa extends Acomodacao{
     private int numeroDeQuartos;
     private String tipo;
 
-    public Casa(Empresa empresa, String endereco, String nome, String tipo, int numeroDeQuartos) {
+    public Casa(Empresa empresa, String endereco, String nome, String tipo, int numeroDeApt) {
         super(empresa, endereco, nome);
         this.numeroDeQuartos = numeroDeQuartos;
         this.tipo = tipo;
